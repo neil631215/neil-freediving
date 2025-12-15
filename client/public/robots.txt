@@ -1,0 +1,18 @@
+# Neil Freediving 網站 robots.txt
+# 允許所有搜尋引擎爬蟲訪問網站
+
+User-agent: *
+Allow: /
+
+# 禁止爬取管理後台
+Disallow: /admin
+Disallow: /admin/
+
+# 禁止爬取 API 端點
+Disallow: /api/
+
+# 網站地圖位置
+Sitemap: https://neilfreediving.manus.space/sitemap.xml
+
+# 爬取延遲（秒）- 避免伺服器負載過重
+Crawl-delay: 1
