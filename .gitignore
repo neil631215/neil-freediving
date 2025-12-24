@@ -105,3 +105,26 @@ temp/
 *.db
 *.sqlite
 *.sqlite3
+
+# Project-specific exclusions
+screenshots/
+uploads/
+backup/
+backups/
+
+# Temporary migration scripts
+scripts/export_all_data.mjs
+scripts/download_s3_images.mjs
+scripts/import_backup_data.mjs
+scripts/upload_and_update_images.mjs
+scripts/create_tables.mjs
+scripts/add_blog_post.mjs
+scripts/import_data.mjs
+scripts/upload_images.mjs
+
+# Verification and research files
+verification_log.md
+404_issues.md
+blog_research_notes.md
+presentation_content.md
+website_audit_notes.md
